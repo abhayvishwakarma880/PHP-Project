@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="zxx">
+
+<!-- Mirrored from html.awaikenthemes.com/proshield/services.html by HTTrack Website Copier/3.x [XR&CO'2014], Sat, 22 Mar 2025 01:59:50 GMT -->
+<head>
+	<!-- Meta -->
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+	<meta name="description" content="">
+	<meta name="keywords" content="">
+	<meta name="author" content="Awaiken">
+	<!-- Page Title -->
+    <title>Proshield - Cyber Security Services HTML Template</title>
+	<!-- Favicon Icon -->
+	<link rel="shortcut icon" type="image/x-icon" href="images/favicon.png">
+	<!-- Google Fonts Css-->
+	<link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet">
+	<!-- Bootstrap Css -->
+	<link href="css/bootstrap.min.css" rel="stylesheet" media="screen">
+	<!-- SlickNav Css -->
+	<link href="css/slicknav.min.css" rel="stylesheet">
+	<!-- Swiper Css -->
+	<link rel="stylesheet" href="css/swiper-bundle.min.css">
+	<!-- Font Awesome Icon Css-->
+	<link href="css/all.min.css" rel="stylesheet" media="screen">
+	<!-- Animated Css -->
+	<link href="css/animate.css" rel="stylesheet">
+    <!-- Magnific Popup Core Css File -->
+	<link rel="stylesheet" href="css/magnific-popup.css">
+	<!-- Mouse Cursor Css File -->
+	<link rel="stylesheet" href="css/mousecursor.css">
+	<!-- Main Custom Css -->
+	<link href="css/custom.css" rel="stylesheet" media="screen">
+</head>
+<body>
+
+    <!-- Preloader Start -->
+	<div class="preloader">
+		<div class="loading-container">
+			<div class="loading"></div>
+			<div id="loading-icon"><img src="images/loader.svg" alt=""></div>
+		</div>
+	</div>
+	<!-- Preloader End -->
+
+    <!-- Topbar Section Start -->
+    <?php include('topbar.php')?>
+    <!-- Topbar Section End -->
+
+    <!-- Header Start -->
+	<?php include('header.php')?>
+	<!-- Header End -->
+
+    <!-- Page Header Start -->
+    <div class="page-header parallaxie">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-12">
+                    <!-- Page Header Box Start -->
+                    <div class="page-header-box">
+                        <h1 class="wow fadeInUp" data-cursor="-opaque">Our services</h1>
+                        <nav class="wow fadeInUp" data-wow-delay="0.2s">
+                            <ol class="breadcrumb">
+                                <li class="breadcrumb-item"><a href="index-2.html">home</a></li>
+                                <li class="breadcrumb-item active" aria-current="page">services</li>
+                            </ol>
+                        </nav>
+                    </div>
+                    <!-- Page Header Box End -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Page Header End -->
+
+    <!-- Page Services Start -->
+    <div class="our-services page-services">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6">
+                    <!-- Service Item Start -->
+                    <div class="service-item wow fadeInUp">
+                        <div class="icon-box">
+                            <img src="images/icon-service-1.svg" alt="">
+                        </div>
+                        <div class="service-title-box">
+                            <div class="service-title">
+                                <h3><a href="service-single.html">Threat Detection and Prevention</a></h3>
+                            </div>
+                            <div class="service-btn">
+                                <a href="service-single.html">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="service-content">
+                            <p>Real-time monitoring and proactive and measures to identify and threats.</p>
+                        </div>
+                    </div>
+                    <!-- Service Item End -->
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <!-- Service Item Start -->
+                    <div class="service-item active wow fadeInUp" data-wow-delay="0.2s">
+                        <div class="icon-box">
+                            <img src="images/icon-service-2.svg" alt="">
+                        </div>
+                        <div class="service-title-box">
+                            <div class="service-title">
+                                <h3><a href="service-single.html">Endpoint Security Solutions</a></h3>
+                            </div>
+                            <div class="service-btn">
+                                <a href="service-single.html">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="service-content">
+                            <p>Real-time monitoring and proactive and measures to identify and threats.</p>
+                        </div>
+                    </div>
+                    <!-- Service Item End -->
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <!-- Service Item Start -->
+                    <div class="service-item wow fadeInUp" data-wow-delay="0.4s">
+                        <div class="icon-box">
+                            <img src="images/icon-service-3.svg" alt="">
+                        </div>
+                        <div class="service-title-box">
+                            <div class="service-title">
+                                <h3><a href="service-single.html">Network Defense and Firewalls</a></h3>
+                            </div>
+                            <div class="service-btn">
+                                <a href="service-single.html">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="service-content">
+                            <p>Real-time monitoring and proactive and measures to identify and threats.</p>
+                        </div>
+                    </div>
+                    <!-- Service Item End -->
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <!-- Service Item Start -->
+                    <div class="service-item wow fadeInUp" data-wow-delay="0.6s">
+                        <div class="icon-box">
+                            <img src="images/icon-service-4.svg" alt="">
+                        </div>
+                        <div class="service-title-box">
+                            <div class="service-title">
+                                <h3><a href="service-single.html">Data Encryption and Privacy</a></h3>
+                            </div>
+                            <div class="service-btn">
+                                <a href="service-single.html">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="service-content">
+                            <p>Real-time monitoring and proactive and measures to identify and threats.</p>
+                        </div>
+                    </div>
+                    <!-- Service Item End -->
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <!-- Service Item Start -->
+                    <div class="service-item wow fadeInUp" data-wow-delay="0.8s">
+                        <div class="icon-box">
+                            <img src="images/icon-service-5.svg" alt="">
+                        </div>
+                        <div class="service-title-box">
+                            <div class="service-title">
+                                <h3><a href="service-single.html">Cloud Security and Compliance</a></h3>
+                            </div>
+                            <div class="service-btn">
+                                <a href="service-single.html">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="service-content">
+                            <p>Real-time monitoring and proactive and measures to identify and threats.</p>
+                        </div>
+                    </div>
+                    <!-- Service Item End -->
+                </div>
+                
+                <div class="col-lg-4 col-md-6">
+                    <!-- Service Item Start -->
+                    <div class="service-item wow fadeInUp" data-wow-delay="1s">
+                        <div class="icon-box">
+                            <img src="images/icon-service-6.svg" alt="">
+                        </div>
+                        <div class="service-title-box">
+                            <div class="service-title">
+                                <h3><a href="service-single.html">Incident Response and Management</a></h3>
+                            </div>
+                            <div class="service-btn">
+                                <a href="service-single.html">
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="service-content">
+                            <p>Real-time monitoring and proactive and measures to identify and threats.</p>
+                        </div>
+                    </div>
+                    <!-- Service Item End -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Page Services End -->
+
+    <!-- Why Choose Us Section Start -->
+    <div class="why-choose-us">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <!-- Why Choose Image Start -->
+                    <div class="why-choose-image">
+                        <figure class="image-anime reveal">
+                            <img src="images/why-choose-image.jpg" alt="">
+                        </figure>
+                    </div>
+                    <!-- Why Choose Image End -->
+                </div>
+
+                <div class="col-lg-6">
+                    <!-- Why Choose Content Start -->
+                    <div class="why-choose-content">
+                        <!-- Section Title Start -->
+                        <div class="section-title dark-section">
+                            <h3 class="wow fadeInUp">why choose us</h3>
+                            <h2 class="wow fadeInUp" data-wow-delay="0.2s" data-cursor="-opaque">Reliable solutions for cybersecurity excellence</h2>
+                        </div>
+                        <!-- Section Title End -->
+
+                        <!-- Why Choose List Start -->
+                        <div class="why-choose-list">
+                            <!-- Why Choose Item Start -->
+                            <div class="why-choose-item wow fadeInUp" data-wow-delay="0.4s">
+                                <div class="icon-box">
+                                    <img src="images/icon-why-choose-1.svg" alt="">
+                                </div>
+                                <div class="why-choose-item-content">
+                                    <h3>expertise and experience</h3>
+                                    <p>A team of seasoned cybersecurity professionals with extensive industry knowledge.</p>
+                                </div>
+                            </div>
+                            <!-- Why Choose Item End -->
+
+                            <!-- Why Choose Item Start -->
+                            <div class="why-choose-item wow fadeInUp" data-wow-delay="0.6s">
+                                <div class="icon-box">
+                                    <img src="images/icon-why-choose-2.svg" alt="">
+                                </div>
+                                <div class="why-choose-item-content">
+                                    <h3>proactive security approach</h3>
+                                    <p>Focused on preventing threats before they impact your system, not just reacting after the fact.</p>
+                                </div>
+                            </div>
+                            <!-- Why Choose Item End -->
+
+                            <!-- Why Choose Item Start -->
+                            <div class="why-choose-item wow fadeInUp" data-wow-delay="0.8s">
+                                <div class="icon-box">
+                                    <img src="images/icon-why-choose-3.svg" alt="">
+                                </div>
+                                <div class="why-choose-item-content">
+                                    <h3>tailored training programs</h3>
+                                    <p>Educating your team on security best practices to reduce human error and enhance vigilance.</p>
+                                </div>
+                            </div>
+                            <!-- Why Choose Item End -->
+                        </div>
+                        <!-- Why Choose List End -->
+                    </div>
+                    <!-- Why Choose Content End -->
+                </div>
+
+                <div class="col-lg-12">
+                    <!-- Why Choose Counter List Start -->
+                    <div class="why-choose-counter-list">
+                        <!-- Why Choose Counter Item Start -->
+                        <div class="why-choose-counter-item">
+                            <div class="icon-box">
+                                <img src="images/icon-why-choose-counter-1.svg" alt="">
+                            </div>
+                            <div class="why-choose-counter-content">
+                                <h3><span class="counter">25</span>+</h3>
+                                <p>Years Experience</p>
+                            </div>
+                        </div>
+                        <!-- Why Choose Counter Item End -->
+
+                        <!-- Why Choose Counter Item Start -->
+                        <div class="why-choose-counter-item">
+                            <div class="icon-box">
+                                <img src="images/icon-why-choose-counter-2.svg" alt="">
+                            </div>
+                            <div class="why-choose-counter-content">
+                                <h3><span class="counter">15</span>K</h3>
+                                <p>project complete</p>
+                            </div>
+                        </div>
+                        <!-- Why Choose Counter Item End -->
+
+                        <!-- Why Choose Counter Item Start -->
+                        <div class="why-choose-counter-item">
+                            <div class="icon-box">
+                                <img src="images/icon-why-choose-counter-3.svg" alt="">
+                            </div>
+                            <div class="why-choose-counter-content">
+                                <h3><span class="counter">16</span>K</h3>
+                                <p>customer happy</p>
+                            </div>
+                        </div>
+                        <!-- Why Choose Counter Item End -->
+
+                        <!-- Why Choose Counter Item Start -->
+                        <div class="why-choose-counter-item">
+                            <div class="icon-box">
+                                <img src="images/icon-why-choose-counter-4.svg" alt="">
+                            </div>
+                            <div class="why-choose-counter-content">
+                                <h3><span class="counter">120</span></h3>
+                                <p>winning awards</p>
+                            </div>
+                        </div>
+                        <!-- Why Choose Counter Item End -->
+                    </div>
+                    <!-- Why Choose Counter List End -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Why Choose Us Section End -->
+
+    <!-- Our Testimonials Section Start -->
+    <div class="our-testimonials">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6">
+                    <!-- Section Title Start -->
+                    <div class="section-title">
+                        <h3 class="wow fadeInUp">testimonials</h3>
+                        <h2 class="wow fadeInUp" data-wow-delay="0.2s" data-cursor="-opaque">Our clients <span>are saying</span></h2>
+                    </div>
+                    <!-- Section Title End -->
+                </div>
+
+                <div class="col-lg-12">
+                    <!-- Testimonial Box Start -->
+                    <div class="testimonial-box parallaxie">
+                        <!-- Testimonial Video Button Start -->
+                        <div class="testimonial-video-button">
+                            <a href="https://www.youtube.com/watch?v=Y-x0efG1seA" class="popup-video" data-cursor-text="Play">
+                                <i class="fa-solid fa-play"></i>
+                            </a>
+                            <h3>Watch video</h3>
+                        </div>
+                        <!-- Testimonial Video Button End -->
+
+                        <!-- Testimonial Slide Box Start -->
+                        <div class="testimonial-slider-box">
+                            <!-- Testimonial Slide Start -->
+                            <div class="testimonial-slider">
+                                <div class="swiper">
+                                    <div class="swiper-wrapper" data-cursor-text="Drag">
+                                        <!-- Testimonial Slide Start -->
+                                        <div class="swiper-slide">
+                                            <div class="testimonial-item">
+                                                <div class="testimonial-header">
+                                                    <div class="testimonial-company-logo">
+                                                        <img src="images/company-logo.svg" alt="">
+                                                    </div>        
+                                                    <div class="testimonial-quote">
+                                                        <img src="images/testimonial-quote.svg" alt="">
+                                                    </div>
+                                                </div>                               
+                                                <div class="testimonial-content">
+                                                    <p>"This cybersecurity service has been a game-changer for my business. The Basic Plan keeps my data secure, and I no longer worry about online threats. The setup was simple, and the team provided excellent support. Highly recommend!"</p>
+                                                    <p>"I love how easy it is to use this service. It's affordable and gives me the confidence to work online without fear of breaches. A must-have for anyone who values their online safety!"</p>
+                                                </div>
+                                                <div class="testimonial-body">
+                                                    <div class="author-image">
+                                                        <figure class="image-anime">
+                                                            <img src="images/author-1.jpg" alt="">
+                                                        </figure>
+                                                    </div>
+                                                    <div class="author-content">
+                                                        <h3>Alex J.</h3>
+                                                        <p>IT manager</p>
+                                                    </div>   
+                                                </div>                                    
+                                            </div>
+                                        </div>
+                                        <!-- Testimonial Slide End -->
+
+                                        <!-- Testimonial Slide Start -->
+                                        <div class="swiper-slide">
+                                            <div class="testimonial-item">
+                                                <div class="testimonial-header">
+                                                    <div class="testimonial-company-logo">
+                                                        <img src="images/company-logo.svg" alt="">
+                                                    </div>        
+                                                    <div class="testimonial-quote">
+                                                        <img src="images/testimonial-quote.svg" alt="">
+                                                    </div>
+                                                </div>                               
+                                                <div class="testimonial-content">
+                                                    <p>"This cybersecurity service has been a game-changer for my business. The Basic Plan keeps my data secure, and I no longer worry about online threats. The setup was simple, and the team provided excellent support. Highly recommend!"</p>
+                                                    <p>"I love how easy it is to use this service. It's affordable and gives me the confidence to work online without fear of breaches. A must-have for anyone who values their online safety!"</p>
+                                                </div>
+                                                <div class="testimonial-body">
+                                                    <div class="author-image">
+                                                        <figure class="image-anime">
+                                                            <img src="images/author-2.jpg" alt="">
+                                                        </figure>
+                                                    </div>
+                                                    <div class="author-content">
+                                                        <h3>Sarah Mitchell</h3>
+                                                        <p>Cloud manager</p>
+                                                    </div>   
+                                                </div>                                    
+                                            </div>
+                                        </div>
+                                        <!-- Testimonial Slide End -->
+                                    </div>
+                                    <div class="testimonial-btn">
+                                        <div class="testimonial-button-prev"></div>
+                                        <div class="testimonial-button-next"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Testimonial Slide End -->
+
+                            <!-- Testimnoial Contact Info Start -->
+                            <div class="testimonial-contact-info">
+                                <!-- Testimonial Contact Box Start -->
+                                <div class="testimonial-contact-box">
+                                    <div class="icon-box">
+                                        <img src="images/icon-phone.svg" alt="">
+                                    </div>
+                                    <div class="testimonial-contact-content">
+                                        <p>If you any questions or need help contact with team. <span><a href="tel:+91123456789">+91-123 456 789</a></span></p>
+                                    </div>
+                                </div>
+                                <!-- Testimonial Contact Box End -->
+                                
+                                <!-- Testimonial Contact Button Start -->
+                                <div class="testimonial-contact-btn">
+                                    <a href="contact.html" class="btn-default">contact us</a>
+                                </div>
+                                <!-- Testimonial Contact Button End -->
+                            </div>
+                            <!-- Testimnoial Contact Info End -->
+                        </div>
+                        <!-- Testimonial Slide Box End -->
+                    </div>
+                    <!-- Testimonials Box End -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Our Testimonials Section End -->
+
+    <!-- What We Do Section Start -->
+    <div class="what-we-do">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <!-- What We Do Image Start -->
+                    <div class="what-we-do-image">
+                        <div class="what-we-do-img-1">
+                            <figure class="image-anime reveal">
+                                <img src="images/what-we-do-img-1.jpg" alt="">
+                            </figure>
+                        </div>
+
+                        <div class="what-we-do-img-2">
+                            <figure class="image-anime reveal">
+                                <img src="images/what-we-do-img-2.jpg" alt="">
+                            </figure>
+                        </div>
+
+                        <div class="company-experience-box what-we-do-circle">
+                            <h2><span class="counter">25</span>+</h2>
+                            <p>Years of experience </p>
+                        </div>
+                    </div>
+                    <!-- What We Do Image End -->
+                </div>
+
+                <div class="col-lg-6">
+                    <!-- What We Do Content Start -->
+                    <div class="what-we-do-content">
+                        <!-- Section Title Start -->
+                        <div class="section-title">
+                            <h3 class="wow fadeInUp">what we do</h3>
+                            <h2 class="wow fadeInUp" data-wow-delay="0.2s" data-cursor="-opaque">Protecting, preventing, <span>securing your future</span></h2>
+                            <p class="wow fadeInUp" data-wow-delay="0.4s">We provide comprehensive cybersecurity services to safeguard your digital assets, prevent potential threats, and ensure a secure environment.</p>
+                        </div>
+                        <!-- Section Title End -->
+
+                        <!-- What We Do Body Start -->
+                        <div class="what-we-do-body wow fadeInUp" data-wow-delay="0.6s">
+                            <ul>
+                                <li>Proactive Threat Detection and Incident Response</li>
+                                <li>Advanced Network Security and Intrusion Prevention</li>
+                                <li>Data Encryption and Secure Information Management</li>
+                            </ul>
+                        </div>
+                        <!-- What We Do Body End -->
+
+                        <!-- What We List Start -->
+                        <div class="what-we-list wow fadeInUp" data-wow-delay="0.8s">
+                            <!-- What We Item Start -->
+                            <div class="what-we-item">
+                                <div class="icon-box">
+                                    <img src="images/icon-what-we-item-1.svg" alt="">
+                                </div>
+                                <div class="what-we-item-content">
+                                    <h3>network and firewall security</h3>
+                                </div>
+                            </div>
+                            <!-- What We Item End -->
+
+                            <!-- What We Item Start -->
+                            <div class="what-we-item">
+                                <div class="icon-box">
+                                    <img src="images/icon-what-we-item-2.svg" alt="">
+                                </div>
+                                <div class="what-we-item-content">
+                                    <h3>data protection and encryption</h3>
+                                </div>
+                            </div>
+                            <!-- What We Item End -->
+                        </div>
+                        <!-- What We List End -->
+                    </div>
+                    <!-- What We Do Content End -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- What We Do Section End -->
+
+    <!-- Our Faqs Section Start -->
+    <div class="our-faqs">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <!-- Faqs Content Start -->
+                    <div class="faq-content">
+                        <!-- Section Title Start -->
+                        <div class="section-title">
+                            <h3 class="wow fadeInUp">faq</h3>
+                            <h2 class="wow fadeInUp" data-wow-delay="0.2s" data-cursor="-opaque">Cybersecurity questions <span>answered clearly</span></h2>
+                        </div>
+                        <!-- Section Title End -->
+
+                        <!-- Faqs Image Start -->
+                        <div class="faq-image">
+                            <figure class="image-anime reveal">
+                                <img src="images/faq-image.jpg" alt="">
+                            </figure>
+                        </div>
+                        <!-- Faqs Image End -->
+                    </div>
+                    <!-- Faqs Content End -->
+                </div>
+                <div class="col-lg-6">
+                    <!-- FAQ Accordion Start -->
+                    <div class="faq-accordion" id="accordion">
+                        <!-- FAQ Item Start -->
+                        <div class="accordion-item wow fadeInUp">
+                            <h2 class="accordion-header" id="heading1">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1" aria-expanded="true" aria-controls="collapse1">
+                                    What is cybersecurity?
+                                </button>
+                            </h2>
+                            <div id="collapse1" class="accordion-collapse collapse show" aria-labelledby="heading1" data-bs-parent="#accordion">
+                                <div class="accordion-body">
+                                    <p>Cybersecurity is critical for safeguarding sensitive information, ensuring business continuity, and preventing financial and reputational loss due to cyberattacks.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- FAQ Item End -->
+
+                        <!-- FAQ Item Start -->
+                        <div class="accordion-item wow fadeInUp" data-wow-delay="0.2s">
+                            <h2 class="accordion-header" id="heading2">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2" aria-expanded="false" aria-controls="collapse2">
+                                    Why is cybersecurity important?
+                                </button>
+                            </h2>
+                            <div id="collapse2" class="accordion-collapse collapse" aria-labelledby="heading2" data-bs-parent="#accordion">
+                                <div class="accordion-body">
+                                    <p>Cybersecurity is critical for safeguarding sensitive information, ensuring business continuity, and preventing financial and reputational loss due to cyberattacks.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- FAQ Item End -->
+
+                        <!-- FAQ Item Start -->
+                        <div class="accordion-item wow fadeInUp" data-wow-delay="0.4s">
+                            <h2 class="accordion-header" id="heading3">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse3" aria-expanded="false" aria-controls="collapse3">
+                                    What are the most common cyber threats?
+                                </button>
+                            </h2>
+                            <div id="collapse3" class="accordion-collapse collapse" aria-labelledby="heading3" data-bs-parent="#accordion">
+                                <div class="accordion-body">
+                                    <p>Cybersecurity is critical for safeguarding sensitive information, ensuring business continuity, and preventing financial and reputational loss due to cyberattacks.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- FAQ Item End -->
+
+                        <!-- FAQ Item Start -->
+                        <div class="accordion-item wow fadeInUp" data-wow-delay="0.6s">
+                            <h2 class="accordion-header" id="heading4">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse4" aria-expanded="false" aria-controls="collapse4">
+                                    How can I protect my business from cyber threats?
+                                </button>
+                            </h2>
+                            <div id="collapse4" class="accordion-collapse collapse" aria-labelledby="heading4" data-bs-parent="#accordion">
+                                <div class="accordion-body">
+                                    <p>Cybersecurity is critical for safeguarding sensitive information, ensuring business continuity, and preventing financial and reputational loss due to cyberattacks.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- FAQ Item End -->
+                    </div>
+                    <!-- FAQ Accordion End -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Our Faqs Section End -->
+
+    <!-- Main Footer Section Start -->
+    <?php include('footer.php')?>
+    <!-- Main Footer Section End -->
+    
+    <!-- Jquery Library File -->
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <!-- Bootstrap js file -->
+    <script src="js/bootstrap.min.js"></script>
+    <!-- Validator js file -->
+    <script src="js/validator.min.js"></script>
+    <!-- SlickNav js file -->
+    <script src="js/jquery.slicknav.js"></script>
+    <!-- Swiper js file -->
+    <script src="js/swiper-bundle.min.js"></script>
+    <!-- Counter js file -->
+    <script src="js/jquery.waypoints.min.js"></script>
+    <script src="js/jquery.counterup.min.js"></script>
+    <!-- Magnific js file -->
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <!-- SmoothScroll -->
+    <script src="js/SmoothScroll.js"></script>
+    <!-- Parallax js -->
+    <script src="js/parallaxie.js"></script>
+    <!-- MagicCursor js file -->
+    <script src="js/gsap.min.js"></script>
+    <script src="js/magiccursor.js"></script>
+    <!-- Text Effect js file -->
+    <script src="js/SplitText.js"></script>
+    <script src="js/ScrollTrigger.min.js"></script>
+    <!-- YTPlayer js File -->
+    <script src="js/jquery.mb.YTPlayer.min.js"></script>
+    <!-- Wow js file -->
+    <script src="js/wow.min.js"></script>
+    <!-- Main Custom js file -->
+    <script src="js/function.js"></script>
+	<script src="../../demo.awaikenthemes.com/assets/js/theme-panel.js"></script>
+</body>
+
+<!-- Mirrored from html.awaikenthemes.com/proshield/services.html by HTTrack Website Copier/3.x [XR&CO'2014], Sat, 22 Mar 2025 01:59:50 GMT -->
+</html>

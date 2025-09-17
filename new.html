@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Document</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    #outer {
+      width: 100%;
+    }
+
+    #head {
+      background: blue;
+      text-align: center;
+    }
+
+    #head ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    #head ul li {
+      padding: 5px 10px;
+    }
+
+    #head li a {
+      text-decoration: none;
+      color: white;
+      line-height: 30px;
+      padding: 5px;
+      border-right: 1px solid white;
+    }
+
+    #logo {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      padding: 10px;
+    }
+
+    #logo img1 {
+      height: 100px;
+      width: 100px;
+      object-fit: cover;
+      padding-left:200px;
+    }
+     #logo img2{
+      height:100px;
+      width:100px;
+      object-fit: cover;
+       padding-left:200px;
+    }
+   #logo img3{
+      height:100px;
+      width:100px;
+      object-fit: cover;
+     padding-left:200px;
+    }
+     #img4{
+      height:200px;
+      width:400px;
+      object-fit:cover;
+       display:flex;
+       margin-top:30px;
+       justify-content:center;
+       position-top:300px
+    }
+
+    #menu {
+      height: 40px;
+      width: 100%;
+      background: #eb3446;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    #menu ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    #menu ul li a {
+      text-decoration: none;
+      color: white;
+      line-height: 40px;
+    }
+
+    #bdy {
+      display: flex;
+      gap: 10px;
+      padding: 10px;
+    }
+
+    #bdy1, #bdy2, #bdy3 {
+      height: 130px;
+    }
+
+    #bdy1 {
+      flex: 1;
+      background: red;
+    }
+
+    #bdy1 img {
+      height: 100%;
+      width: 100%;
+      object-fit: cover;
+    }
+
+    #bdy2 {
+      width: 150px;
+      background: yellow;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    #bdy3 {
+      width: 150px;
+      background: green;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    #bdy2 span,
+    #bdy3 span {
+      background: #323232;
+      color: white;
+      padding: 5px 10px;
+      text-transform: uppercase;
+    }
+
+    #bdy3 span {
+      background: #34eb58;
+    }
+
+    #mrq {
+      display: flex;
+      height: 50px;
+      width: 100%;
+    }
+
+    #mrq1 {
+      width: 10%;
+      background: #eb345e;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    #mrq2 {
+      width: 90%;
+    }
+
+    #mrq2 marquee {
+      line-height: 50px;
+    }
+
+    #adms {
+      padding: 20px;
+    }
+
+    #adms h3 {
+      margin-bottom: 10px;
+    }
+
+    #adms hr {
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="outer">
+    <div id="head">
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Download</a></li>
+        <li><a href="#">Tender</a></li>
+        <li><a href="#">Circular</a></li>
+        <li><a href="#">Media coverage</a></li>
+        <li><a href="#">Press Release</a></li>
+        <li><a href="#">Photo Gallery</a></li>
+        <li><a href="#">Fee structure</a></li>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <div id="logo">
+      <img src="/storage/emulated/0/Download/Quick Share/IMG-20250701-WA0002.jpg" alt="Image 1"/>
+      <img src="/storage/emulated/0/Download/Quick Share/IMG-20250701-WA0001.jpg" alt="Image 2"/>
+      <img src="/storage/emulated/0/Download/Quick Share/IMG-20250701-WA0000.jpg" alt="Image 3"/>
+  </div>
+  <div id="img4" align="center">
+       <img src="/storage/emulated/0/Download/Quick Share/IMG-20250701-WA0003.jpg" alt="Image 4" padding-top="200px"/>
+    </div>
+
+    <div id="menu">
+      <ul>
+        <li><a href="#">About us</a></li>
+        <li><a href="#">Governance</a></li>
+        <li><a href="#">Faculty/Institution </a></li>
+        <li><a href="#">Academics</a></li>
+        <li><a href="#">Admissions</a></li>
+        <li><a href="#">Results</a></li>
+        <li><a href="#">Reports</a></li>
+        <li><a href="#">RIT</a></li>
+        <li><a href="#">Affiliation</a></li>
+        <li><a href="#">UHV</a></li>
+        
+      </ul>
+    </div>
+
+    <div id="bdy">
+      <div id="bdy1">
+        <img src="/storage/emulated/0/Download/slider11.jpg" alt="" />
+      </div>
+      <div id="bdy2">
+        
+        <span>Important Link</span>
+      </div>
+      <div id="bdy3">
+        <span>What is New</span>
+      </div>
+    </div>
+
+    <div id="mrq">
+      <div id="mrq1"><span>NOTICE</span></div>
+      <div id="mrq2"><marquee> NBA Accredited Programs|| NAAC Programs|| NIRF Ranking|| Registration for NRI & KM Quota Counselling 2025 || Admission Guidelines for Academic Session 2025-26 </marquee></div>
+    </div>
+
+    <div id="adms">
+      <h3>Admission 2025–2026</h3>
+      <hr width="60%">
+      <h4>Applications are now open for the new academic session.</h4>
+    </div>
+
+  </div>
+
+</body>
+</html>
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Document</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    #outer {
+      width: 100%;
+    }
+
+    #head {
+      background: blue;
+      text-align: center;
+    }
+
+    #head ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    #head ul li {
+      padding: 5px 10px;
+    }
+
+    #head li a {
+      text-decoration: none;
+      color: white;
+      line-height: 30px;
+      padding: 5px;
+      border-right: 1px solid white;
+    }
+
+    #logo {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      padding: 10px;
+    }
+
+    #logo img {
+      height: 100px;
+      width: 100px;
+      object-fit: cover;
+    }
+
+    #menu {
+      height: 40px;
+      width: 100%;
+      background: #eb3446;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    #menu ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    #menu ul li a {
+      text-decoration: none;
+      color: white;
+      line-height: 40px;
+    }
+
+    #bdy {
+      display: flex;
+      gap: 10px;
+      padding: 10px;
+    }
+
+    #bdy1, #bdy2, #bdy3 {
+      height: 130px;
+    }
+
+    #bdy1 {
+      flex: 1;
+      background: red;
+    }
+
+    #bdy1 img {
+      height: 100%;
+      width: 100%;
+      object-fit: cover;
+    }
+
+    #bdy2 {
+      width: 150px;
+      background: yellow;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    #bdy3 {
+      width: 150px;
+      background: green;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    #bdy2 span,
+    #bdy3 span {
+      background: #323232;
+      color: white;
+      padding: 5px 10px;
+      text-transform: uppercase;
+    }
+
+    #bdy3 span {
+      background: #34eb58;
+    }
+
+    #mrq {
+      display: flex;
+      height: 50px;
+      width: 100%;
+    }
+
+    #mrq1 {
+      width: 10%;
+      background: #eb345e;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    #mrq2 {
+      width: 90%;
+    }
+
+    #mrq2 marquee {
+      line-height: 50px;
+    }
+
+    #adms {
+      padding: 20px;
+    }
+
+    #adms h3 {
+      margin-bottom: 10px;
+    }
+
+    #adms hr {
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="outer">
+    <div id="head">
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Download</a></li>
+        <li><a href="#">Tender</a></li>
+        <li><a href="#">Circular</a></li>
+        <li><a href="#">Media coverage</a></li>
+        <li><a href="#">Press Release</a></li>
+        <li><a href="#">Photo Gallery</a></li>
+        <li><a href="#">Fee structure</a></li>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <div id="logo">
+      <img src="/storage/emulated/0/Download/Quick Share/IMG-20250701-WA0002.jpg" alt="Image 1"/>
+      <img src="/storage/emulated/0/Download/Quick Share/IMG-20250701-WA0001.jpg" alt="Image 2"/>
+      <img src="/storage/emulated/0/Download/Quick Share/IMG-20250701-WA0000.jpg" alt="Image 3"/><br/></br/>
+    
+       <img src="/storage/emulated/0/Download/Quick Share/IMG-20250701-WA0003.jpg" alt="Image 4"/>
+    </div>
+
+    <div id="menu">
+      <ul>
+        <li><a href="#">About us</a></li>
+        <li><a href="#">Governance</a></li>
+        <li><a href="#">About us</a></li>
+        <li><a href="#">Governance</a></li>
+      </ul>
+    </div>
+
+    <div id="bdy">
+      <div id="bdy1">
+        <img src="path/to/body-image.jpg" alt="Main Content" />
+      </div>
+      <div id="bdy2">
+        <span>Important Link</span>
+      </div>
+      <div id="bdy3">
+        <span>What is New</span>
+      </div>
+    </div>
+
+    <div id="mrq">
+      <div id="mrq1"><span>NOTICE</span></div>
+      <div id="mrq2"><marquee>Admission Open 2025-2026</marquee></div>
+    </div>
+
+    <div id="adms">
+      <h3>Admission 2025–2026</h3>
+      <hr width="60%">
+      <h4>Applications are now open for the new academic session.</h4>
+    </div>
+
+  </div>
+
+</body>
+</html>
