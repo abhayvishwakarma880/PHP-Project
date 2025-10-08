@@ -214,59 +214,212 @@
     <!-- Page Header End -->
 
     <!-- Refund & Reimbursement Section Start -->
-    <div class="blog-section pt-120 pb-120">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12">
-                    <div class="section-title text-center wow fadeInUp">
-                        <h2>Refund & Reimbursement Policy</h2>
-                        <p>Our policies for refunds and reimbursements</p>
-                    </div>
+<div class="blog-section pt-120 pb-120">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12">
+                <div class="section-title text-center" data-aos="fade-down" data-aos-duration="1000">
+                    <h2>Refund & Reimbursement Policy</h2>
+                    <p>Our policies for refunds and reimbursements</p>
                 </div>
             </div>
-            
-            <div class="row">
-                <div class="col-lg-12 offset-lg-12">
-                    <div class="refund-content wow fadeInUp" data-wow-delay="0.2s">
-                        <h3>Refund Policy</h3>
-                        <p>At Proshield, we strive to provide the best cyber security services to our clients. If you are not satisfied with our services, you may be eligible for a refund under the following conditions:</p>
-                        
-                        <ul>
-                            <li>Refund requests must be made within 14 days of service purchase</li>
-                            <li>Services must not have been utilized beyond initial consultation</li>
-                            <li>Refunds will be processed within 7-10 business days</li>
-                            <li>A 10% processing fee may apply for certain services</li>
-                        </ul>
-                        
-                        <h3>Reimbursement Policy</h3>
-                        <p>In cases where our services fail to meet guaranteed security standards resulting in financial loss, clients may be eligible for reimbursement:</p>
-                        
-                        <ul>
-                            <li>Reimbursement claims must be filed within 30 days of incident</li>
-                            <li>Proper documentation of losses must be provided</li>
-                            <li>Maximum reimbursement is limited to the amount paid for services</li>
-                            <li>Claims will be investigated by our security team</li>
-                        </ul>
-                        
-                        <h3>How to Request</h3>
-                        <p>To request a refund or reimbursement, please contact our customer support team with:</p>
-                        
-                        <ul>
-                            <li>Your service contract number</li>
-                            <li>Detailed reason for request</li>
-                            <li>Any supporting documentation</li>
-                            <li>Preferred method of refund</li>
-                        </ul>
-                        
-                        <div class="note-box">
-                            <p><strong>Note:</strong> Certain services may have specific refund conditions as outlined in your service agreement. All decisions regarding refunds and reimbursements are at the discretion of Proshield management.</p>
-                        </div>
+        </div>
+        
+        <div class="row">
+            <div class="col-lg-12">
+                <div class="refund-content" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+                    <h3>Refund Policy</h3>
+                    <p>At Proshield, we strive to provide the best cyber security services to our clients. If you are not satisfied with our services, you may be eligible for a refund under the following conditions:</p>
+                    
+                    <ul style="list-style: none;">
+                        <li class="hover-effect">Refund requests must be made within 14 days of service purchase</li>
+                        <li class="hover-effect">Services must not have been utilized beyond initial consultation</li>
+                        <li class="hover-effect">Refunds will be processed within 7-10 business days</li>
+                        <li class="hover-effect">A 10% processing fee may apply for certain services</li>
+                    </ul>
+                    
+                    <h3>Reimbursement Policy</h3>
+                    <p>In cases where our services fail to meet guaranteed security standards resulting in financial loss, clients may be eligible for reimbursement:</p>
+                    
+                    <ul style="list-style: none;">
+                        <li class="hover-effect">Reimbursement claims must be filed within 30 days of incident</li>
+                        <li class="hover-effect">Proper documentation of losses must be provided</li>
+                        <li class="hover-effect">Maximum reimbursement is limited to the amount paid for services</li>
+                        <li class="hover-effect">Claims will be investigated by our security team</li>
+                    </ul>
+                    
+                    <h3>How to Request</h3>
+                    <p>To request a refund or reimbursement, please contact our customer support team with:</p>
+                    
+                    <ul style="list-style: none;">
+                        <li class="hover-effect">Your service contract number</li>
+                        <li class="hover-effect">Detailed reason for request</li>
+                        <li class="hover-effect">Any supporting documentation</li>
+                        <li class="hover-effect">Preferred method of refund</li>
+                    </ul>
+                    
+                    <div class="note-box hover-effect" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">
+                        <p><strong>Note:</strong> Certain services may have specific refund conditions as outlined in your service agreement. All decisions regarding refunds and reimbursements are at the discretion of Proshield management.</p>
                     </div>
                 </div>
             </div>
         </div>
     </div>
-    <!-- Refund & Reimbursement Section End -->
+</div>
+<!-- Refund & Reimbursement Section End -->
+
+<!-- Add this CSS for hover animation -->
+<style>
+.hover-effect {
+    transition: all 0.3s ease;
+}
+
+.hover-effect:hover {
+    transform: translateY(-5px);
+    color: #0066ff;
+}
+</style>
+
+
+<!-- Customer Testimonials Section Start -->
+<section class="testimonials-section pt-120 pb-120" style="background-color:#f7f9fc;">
+    <div class="container">
+        <div class="row justify-content-center mb-5">
+            <div class="col-lg-8 text-center">
+                <h2 class="section-title wow fadeInUp" data-aos="fade-down">What Our Clients Say</h2>
+                <p class="wow fadeInUp" data-aos="fade-up" data-aos-delay="200">Hear from our satisfied clients about our cyber security services</p>
+            </div>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-4" data-aos="fade-up">
+                <div class="testimonial-card p-4 bg-white rounded shadow-sm text-center h-100">
+                    <i class="fas fa-quote-left fa-2x mb-3" style="color:#0066ff;"></i>
+                    <p>"Proshield helped secure our systems effectively. Their team is professional and responsive."</p>
+                    <h5 class="mt-3">— Rajesh Kumar</h5>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                <div class="testimonial-card p-4 bg-white rounded shadow-sm text-center h-100">
+                    <i class="fas fa-quote-left fa-2x mb-3" style="color:#0066ff;"></i>
+                    <p>"Excellent service and support. We were impressed with their cyber security audit."</p>
+                    <h5 class="mt-3">— Priya Sharma</h5>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="400">
+                <div class="testimonial-card p-4 bg-white rounded shadow-sm text-center h-100">
+                    <i class="fas fa-quote-left fa-2x mb-3" style="color:#0066ff;"></i>
+                    <p>"Highly recommended! The team is skilled and reliable."</p>
+                    <h5 class="mt-3">— Anil Verma</h5>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Customer Testimonials Section End -->
+
+<style>
+.testimonial-card {
+    transition: all 0.3s ease;
+}
+.testimonial-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+</style>
+
+
+<style>
+.grayscale-hover {
+    filter: grayscale(100%);
+    transition: all 0.3s ease;
+}
+.grayscale-hover:hover {
+    filter: grayscale(0%);
+    transform: scale(1.05);
+}
+</style>
+
+
+<!-- Why Choose Us Section Start -->
+<section class="why-choose-us pt-120 pb-120" style="background-color:#f9f9f9;">
+    <div class="container">
+        <div class="row justify-content-center mb-5">
+            <div class="col-lg-8 text-center">
+                <h2 class="section-title wow fadeInUp" data-aos="fade-down">Why Choose Proshield?</h2>
+                <p class="wow fadeInUp" data-aos="fade-up" data-aos-delay="200">We provide top-notch cyber security solutions that ensure your business is safe, compliant, and ahead of threats.</p>
+            </div>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-4" data-aos="zoom-in">
+                <div class="benefit-box text-center p-4 rounded bg-white shadow-hover">
+                    <i class="fas fa-shield-alt fa-3x mb-3" style="color:#4e9cff;"></i>
+                    <h4>Trusted Security Experts</h4>
+                    <p>Our certified team ensures your systems are protected with advanced security measures.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+                <div class="benefit-box text-center p-4 rounded bg-white shadow-hover">
+                    <i class="fas fa-clock fa-3x mb-3" style="color:#4e9cff;"></i>
+                    <h4>24/7 Support</h4>
+                    <p>We are available around the clock to assist you with security threats and queries.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="400">
+                <div class="benefit-box text-center p-4 rounded bg-white shadow-hover">
+                    <i class="fas fa-lightbulb fa-3x mb-3" style="color:#4e9cff;"></i>
+                    <h4>Innovative Solutions</h4>
+                    <p>We use cutting-edge technology to proactively prevent cyber threats and data breaches.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="600">
+                <div class="benefit-box text-center p-4 rounded bg-white shadow-hover">
+                    <i class="fas fa-user-shield fa-3x mb-3" style="color:#4e9cff;"></i>
+                    <h4>Customized Security Plans</h4>
+                    <p>Our solutions are tailored to fit your business needs and compliance requirements.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="800">
+                <div class="benefit-box text-center p-4 rounded bg-white shadow-hover">
+                    <i class="fas fa-chart-line fa-3x mb-3" style="color:#4e9cff;"></i>
+                    <h4>Performance & Compliance</h4>
+                    <p>We ensure your security measures align with industry standards and regulations.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="1000">
+                <div class="benefit-box text-center p-4 rounded bg-white shadow-hover">
+                    <i class="fas fa-users fa-3x mb-3" style="color:#4e9cff;"></i>
+                    <h4>Experienced Team</h4>
+                    <p>Our experts have years of experience handling complex cyber security challenges.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Why Choose Us Section End -->
+
+<style>
+.shadow-hover {
+    transition: all 0.3s ease;
+}
+.shadow-hover:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+</style>
+
+
+
+<!-- Include AOS Library -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script>
+    AOS.init({
+        once: true, // animation happens only once
+        duration: 1000, // default duration
+    });
+</script>
+
 
     <!-- Main Footer Section Start -->
     <?php include('footer.php')?>
